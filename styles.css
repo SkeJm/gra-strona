@@ -1,0 +1,30 @@
+body {
+    background-color: rgb(26, 26, 26);
+    color: rgb(189, 189, 189);
+}
+
+.header {
+    text-align: center;
+}
+
+.pomysly {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    width: 90%;
+    margin: 0 auto;
+}
+.pomysly > div {
+    padding-bottom: 30%;
+    border-style: solid;
+    border-width: 3px;
+}
+
+.pomysly > div > h1 {
+    text-align: center;
+
+}
+
+.vl {
+  border-left: 6px solid green;
+  height: 500px;
+}
